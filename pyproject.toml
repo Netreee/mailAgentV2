@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mail-butler"
+version = "2.0.0"
+description = "AI Email Butler - 智能邮件管家"
+requires-python = ">=3.11"
+dependencies = [
+    "neo4j>=5.0.0",
+    "python-dotenv>=1.0.0",
+    "imap-tools>=1.0.0",
+    "pymupdf>=1.23.0",
+    "unstructured>=0.10.0",
+    "litellm>=1.0.0",
+    "graphiti-core>=0.3.0",
+    "langgraph>=0.0.40",
+    "openai>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.scripts]
+mail-butler = "mail_butler.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mail_butler"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

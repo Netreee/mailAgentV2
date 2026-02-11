@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*.local
+.venv/
+.idea/
+.pytest_cache/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite
+*.db
+data/
+log/
+failed_ingest.jsonl

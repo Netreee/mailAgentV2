@@ -1,0 +1,8 @@
+neo4j
+python-dotenv
+imap-tools
+pymupdf
+unstructured
+litellm
+graphiti-core
+langgraph
